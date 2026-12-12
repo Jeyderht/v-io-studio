@@ -2,7 +2,7 @@
 
 All the web styling lives in `style.css`, organised into 16 numbered blocks.
 The 17 `:root` blocks and the 2.0/2.1… override layers from 2.6 were replaced by
-one set of tokens (168 KB → ~80 KB, `!important` 25 → 13 functional cases).
+one set of tokens (168 KB → ~80 KB, `!important` 25 → 16, all functional).
 
 ## Tokens
 - **Brand:** `--brand #003ED8` (official, unchanged). `--brand-ink` is used for text
